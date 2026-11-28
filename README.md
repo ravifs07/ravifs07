@@ -1,8 +1,8 @@
-<!-- ✨ AKANKSHA SINGH | GITHUB PROFILE -->
+<!-- ✨ RAVI SHAH | GITHUB PROFILE -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=220&section=header&text=Akanksha%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Turning%20Curiosity%20Into%20Creativity%20✨&descAlignY=55&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=220&section=header&text=RAVI%20SHAH&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Turning%20Curiosity%20Into%20Creativity%20✨&descAlignY=55&descSize=17" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Akanksha+%F0%9F%91%8B;MCA+Student+%7C+Tech+Explorer;Python+%7C+Data+Analytics+%7C+Web+Development;Learning%2C+Building+%26+Growing+Every+Day!" />
 
