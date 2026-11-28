@@ -1,65 +1,68 @@
-# Hi there, I'm Ravi Shah 👋
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=600&lines=Data+Scientist+%7C+ML+Engineer;Python+%7C+SQL+%7C+Deep+Learning;Turning+data+into+decisions)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=20&pause=1200&color=4C9EFF&center=true&vCenter=true&random=false&width=560&lines=Data+Scientist+Enthusiast;Python+%C2%B7+SQL+%C2%B7+Machine+Learning;Deep+Learning+%C2%B7+NLP+%C2%B7+Time+Series;Turning+data+into+decisions)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## 🧠 About Me
+## `$ whoami`
 
-I'm a **Data Science Enthusiast** based in **Bangalore, India**, passionate about extracting meaningful insights from raw data and building intelligent systems that make a real-world impact.
-
-- 🔭 Currently learning at **Learnbay** — sharpening my ML & AI skills
-- 💡 Focused on **Machine Learning · Deep Learning · NLP · Time Series**
-- 📊 Proficient in **Python · SQL · Power BI · Tableau · Excel**
-- 🤝 Open to collaborations on data science and analytics projects
-- 📫 Reach me at **ravishah3461@gmail.com**
+```python
+ravi = {
+    "name"      : "Ravi Shah",
+    "location"  : "Bangalore, India 🇮🇳",
+    "learning"  : "Learnbay",
+    "focus"     : ["Machine Learning", "Deep Learning", "NLP", "Time Series"],
+    "tools"     : ["Python", "SQL", "Power BI", "Tableau", "TensorFlow"],
+    "contact"   : "ravishah3461@gmail.com",
+    "open_to"   : "Collaborations on data science & analytics projects",
+}
+```
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-**Languages & Core Tools**
+**Languages & Core**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0a1e36?style=flat-square&logo=python&logoColor=4c9eff)
+![SQL](https://img.shields.io/badge/SQL-0a1e36?style=flat-square&logo=mysql&logoColor=4c9eff)
+![C](https://img.shields.io/badge/C-141921?style=flat-square&logo=c&logoColor=6e7f96)
 
-**Data Science & ML**
+**Machine Learning & AI**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-061f1c?style=flat-square&logo=scikitlearn&logoColor=2dd4bf)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1e1200?style=flat-square&logo=tensorflow&logoColor=f59e0b)
+![Keras](https://img.shields.io/badge/Keras-1e1200?style=flat-square&logo=keras&logoColor=f59e0b)
+![Pandas](https://img.shields.io/badge/Pandas-061f1c?style=flat-square&logo=pandas&logoColor=2dd4bf)
+![NumPy](https://img.shields.io/badge/NumPy-0a1e36?style=flat-square&logo=numpy&logoColor=4c9eff)
 
-**Data Visualization**
+**Visualisation & BI**
 
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-1e1200?style=flat-square&logo=powerbi&logoColor=f59e0b)
+![Tableau](https://img.shields.io/badge/Tableau-1e1200?style=flat-square&logo=tableau&logoColor=f59e0b)
+![Excel](https://img.shields.io/badge/Excel-071a0f?style=flat-square&logo=microsoftexcel&logoColor=34d399)
 
 **Databases & Cloud**
 
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0a1e36?style=flat-square&logo=mysql&logoColor=4c9eff)
+![MongoDB](https://img.shields.io/badge/MongoDB-071a0f?style=flat-square&logo=mongodb&logoColor=34d399)
+![Oracle](https://img.shields.io/badge/Oracle-1e1200?style=flat-square&logo=oracle&logoColor=f59e0b)
+![AWS](https://img.shields.io/badge/AWS-1e1200?style=flat-square&logo=amazonaws&logoColor=f59e0b)
+![Linux](https://img.shields.io/badge/Linux-141921?style=flat-square&logo=linux&logoColor=6e7f96)
 
 ---
 
 ## 📌 Featured Projects
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [🔬 Data Science Projects](https://github.com/ravifs07/Data-Science-Projects) | End-to-end DS projects covering EDA, feature engineering, and model deployment | Python, Jupyter |
-| [🤖 Machine Learning](https://github.com/ravifs07/Machine-Learning) | Supervised & unsupervised ML algorithms with real datasets | Scikit-Learn, Pandas |
-| [🧬 Deep Learning](https://github.com/ravifs07/Deep-Learning-) | Neural networks, CNNs, RNNs, and NLP models | TensorFlow, Keras |
-| [🐍 Python Mini Projects](https://github.com/ravifs07/Python-Mini-Projects) | Fun, practical Python scripts and automation tools | Python |
-| [🐢 Python Turtle Tricks](https://github.com/ravifs07/Python-Turtle-Tricks) | Creative visual coding with Python Turtle | Python |
+| | Project | Description | Stack |
+|--|---------|-------------|-------|
+| 🔬 | [**Data Science Projects**](https://github.com/ravifs07/Data-Science-Projects) | End-to-end DS projects — EDA, feature engineering, model deployment | `Python` `Jupyter` |
+| 🤖 | [**Machine Learning**](https://github.com/ravifs07/Machine-Learning) | Supervised & unsupervised algorithms on real-world datasets | `Scikit-Learn` `Pandas` |
+| 🧬 | [**Deep Learning**](https://github.com/ravifs07/Deep-Learning-) | CNNs, RNNs, NLP models | `TensorFlow` `Keras` |
+| 🐍 | [**Python Mini Projects**](https://github.com/ravifs07/Python-Mini-Projects) | Practical scripts & automation tools | `Python` |
+| 🐢 | [**Python Turtle Tricks**](https://github.com/ravifs07/Python-Turtle-Tricks) | Creative visual coding | `Python` |
 
 ---
 
@@ -67,35 +70,28 @@ I'm a **Data Science Enthusiast** based in **Bangalore, India**, passionate abou
 
 <div align="center">
 
-![Ravi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ravifs07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+<img src="https://github-readme-stats.vercel.app/api?username=ravifs07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f1318&title_color=4c9eff&icon_color=2dd4bf&text_color=6e7f96" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravifs07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f1318&title_color=4c9eff&text_color=6e7f96" height="150"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ravifs07&layout=compact&theme=tokyonight&hide_border=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=ravifs07&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🌐 Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravi-shah-667663204/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Vinit3153104)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ravifs07/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/vinitfs07)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/@ravishah31041)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravishah3461@gmail.com)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=ravifs07&theme=tokyonight&hide_border=true&background=0f1318&ring=4c9eff&fire=f59e0b&currStreakLabel=6e7f96)](https://git.io/streak-stats)
 
 </div>
 
 ---
 
+## 🌐 Connect
+
+<a href="https://www.linkedin.com/in/ravi-shah-667663204/"><img src="https://img.shields.io/badge/LinkedIn-0a1e36?style=flat-square&logo=linkedin&logoColor=4c9eff"/></a>
+<a href="https://twitter.com/Vinit3153104"><img src="https://img.shields.io/badge/Twitter-0d1f30?style=flat-square&logo=twitter&logoColor=60a5fa"/></a>
+<a href="https://www.instagram.com/ravifs07/"><img src="https://img.shields.io/badge/Instagram-1a0d20?style=flat-square&logo=instagram&logoColor=c4b5fd"/></a>
+<a href="https://kaggle.com/vinitfs07"><img src="https://img.shields.io/badge/Kaggle-061a1f?style=flat-square&logo=kaggle&logoColor=2dd4bf"/></a>
+<a href="https://www.hackerrank.com/@ravishah31041"><img src="https://img.shields.io/badge/HackerRank-0a2010?style=flat-square&logo=hackerrank&logoColor=34d399"/></a>
+<a href="mailto:ravishah3461@gmail.com"><img src="https://img.shields.io/badge/Email-1a0a08?style=flat-square&logo=gmail&logoColor=fb923c"/></a>
+
+---
+
 <div align="center">
-
-*"Data is the new oil — but like oil, it's valuable only when refined."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=ravifs07&color=38BDF8&style=flat-square)
-
+<sub><i>"Data is the new oil — but like oil, it's valuable only when refined."</i></sub>
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=ravifs07&color=4c9eff&style=flat-square&label=Profile+Views"/>
 </div>
